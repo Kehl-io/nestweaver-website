@@ -4,15 +4,14 @@
       Get started
     </h2>
     <div class="border-ink-800 bg-ink-900 mb-8 rounded-xl border p-6">
-      <h3 class="text-ink-50 mb-2 font-semibold">Upgrading to 12.3.0</h3>
+      <h3 class="text-ink-50 mb-2 font-semibold">Upgrading to 12.4.0</h3>
       <p class="text-ink-400 text-sm">
         Quit editors and agents that run <code class="text-ink-200">nestweaver mcp</code>, stop the
-        old daemon and back up with the previous binary before installing 12.3.0. Force re-index
-        each repository once for resolver generation 25 and parsed cache 19. Vaults re-derive when
-        the daemon starts (refresh any that still reports stale); after that, a 12.2.9 binary cannot
-        refresh them. LadybugDB stays at storage format 49. Authorization rules now withhold all
-        vault content from restricted callers. <a
-          href="https://docs.nestweaver.kehl.io/guides/release-12-3-0/"
+        old daemon, and back up with the previous binary before installing 12.4.0. The first
+        writable checkpoint upgrades storage format 49 to 53. Use the pre-upgrade archive to roll
+        back. Force-index repositories marked stale for resolver generation 26 and check vault
+        derivation after startup. <a
+          href="https://docs.nestweaver.kehl.io/guides/release-12-4-0/"
           class="text-cobalt hover:text-halo underline underline-offset-2"
           >Upgrade and rollback steps</a
         >
