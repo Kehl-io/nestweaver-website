@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.13](https://github.com/Kehl-io/nestweaver-website/compare/v0.2.12...v0.2.13) (2026-12-09)
+
+
+### Bug Fixes
+
+* update the product site for NestWeaver 12.4.1 ([#32](https://github.com/Kehl-io/nestweaver-website/issues/32)) ([4491ffc](https://github.com/Kehl-io/nestweaver-website/commit/4491ffcc82faffe4cd264673d66e37b9aa87a8d5))
+
 ## [0.2.12](https://github.com/Kehl-io/nestweaver-website/compare/v0.2.11...v0.2.12) (2026-12-07)
 
 
