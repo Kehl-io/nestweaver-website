@@ -4,13 +4,14 @@
       Get started
     </h2>
     <div class="border-ink-800 bg-ink-900 mb-8 rounded-xl border p-6">
-      <h3 class="text-ink-50 mb-2 font-semibold">Upgrading to 12.4.2</h3>
+      <h3 class="text-ink-50 mb-2 font-semibold">Upgrading to 12.4.3</h3>
       <p class="text-ink-400 text-sm">
-        Quit editors and agents that run <code class="text-ink-200">nestweaver mcp</code> and stop the
-        old daemon before installing 12.4.2. The storage format is unchanged from 12.4.1. Force-index
-        repositories marked stale for resolver generation 29, and upgrade snapshot replicas before their
-        origin. <a
-          href="https://docs.nestweaver.kehl.io/guides/release-12-4-2/"
+        Quit editors and agents using MCP, stop the old daemon, and back up with the old binary
+        before installing 12.4.3. The storage format is unchanged from 12.4.2. For legacy Git-backed
+        subdirectories reported as unverifiable, verify the intended checkout and index it
+        explicitly. If upgrading from before 12.4.2, follow the resolver refresh and replica
+        guidance in the upgrade guide. <a
+          href="https://docs.nestweaver.kehl.io/guides/release-12-4-3/"
           class="text-cobalt hover:text-halo underline underline-offset-2"
           >Upgrade and rollback steps</a
         >
